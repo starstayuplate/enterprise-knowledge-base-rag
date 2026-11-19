@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.runtime/
+.tmp/
+tmp/
+data/knowledge_base/
+*.log
+.coverage
+htmlcov/
+.idea/
+.vscode/
+

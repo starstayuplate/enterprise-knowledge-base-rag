@@ -1,0 +1,300 @@
+{
+  "corpus_version": "travel-policy-corpus",
+  "collected_at_utc": "2026-10-15T10:58:15.908510+00:00",
+  "original_source_count": 32,
+  "privacy_review": {
+    "contains_raw_source_files": false,
+    "contains_sealed_evaluation_data": false,
+    "contact_information_redacted": true
+  },
+  "source_documents": [
+    {
+      "source_id": "SYSU-001",
+      "title": "国内差旅费官方入口及审批流程更新说明",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9.html?v=10.08",
+      "policy_status": "public_as_fetched",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-001.md",
+      "input_sha256": "5f46f2bc1864cf6f38b62c009c0571f429d8f254b073a4cfa9aa950112c94b25"
+    },
+    {
+      "source_id": "SYSU-002",
+      "title": "中山大学差旅费管理办法（2022）",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/1.1.html?v=2.26",
+      "policy_status": "historical_2022_not_current",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-002.md",
+      "input_sha256": "3fd5f8832b05274337705c69e4e80c6ec12151dfc04f12ee1990ba5204ca61d9"
+    },
+    {
+      "source_id": "SYSU-003",
+      "title": "中山大学野外考察差旅费管理细则（2022）",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/10.%20%E9%87%8E%E5%A4%96%E8%80%83%E5%AF%9F%E5%B7%AE%E6%97%85%E8%B4%B9/1.1.html?v=2.26",
+      "policy_status": "special_scope_verify_applicability",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-003.md",
+      "input_sha256": "c5f6189121395d99a77b0d1c45ab112d10e8d4d8d2efe03a541c00e17bf191cc"
+    },
+    {
+      "source_id": "SYSU-004",
+      "title": "学校公务出差审批管理工作指引（2023-06-20）",
+      "url": "https://seit.sysu.edu.cn/sites/default/files/2023-06/%E5%AD%A6%E6%A0%A1%E5%85%AC%E5%8A%A1%E5%87%BA%E5%B7%AE%E5%AE%A1%E6%89%B9%E7%AE%A1%E7%90%86%E5%B7%A5%E4%BD%9C%E6%8C%87%E5%BC%95%EF%BC%882023%E5%B9%B46%E6%9C%8820%E6%97%A5%E6%9B%B4%E6%96%B0%EF%BC%89_0.pdf",
+      "policy_status": "historical_guidance_before_2025_change",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-004.md",
+      "input_sha256": "5fadda74c03ec07f230e3a3f577efab2c656bdf42be348b6496381afde49a17e"
+    },
+    {
+      "source_id": "SYSU-005",
+      "title": "城市间交通费标准表",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/3.1【标准】城市间交通费标准表.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-005.md",
+      "input_sha256": "9db58b0e7b6db8b0ff3ddb3a9a124a10547f8b412ba17b3b161ec5b2f9f2f564"
+    },
+    {
+      "source_id": "SYSU-006",
+      "title": "住宿费标准表",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/3.2【标准】住宿费标准表.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-006.md",
+      "input_sha256": "87435115528c4cf4e6f670a9cced0e03f83d60471c7417914c4869636c976ba0"
+    },
+    {
+      "source_id": "SYSU-007",
+      "title": "国内差旅费审核要点及开支标准",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.2.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-007.md",
+      "input_sha256": "cc2dfe3749818b4471ab50e004587a8157afe7a3353744e57a0a90779b5573a9"
+    },
+    {
+      "source_id": "SYSU-008",
+      "title": "国内差旅费报销附件要求",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.3.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-008.md",
+      "input_sha256": "12d307831a07f44fe183d22784b2e347e3a1c7e0e584ed4ef173b608d0efae79"
+    },
+    {
+      "source_id": "SYSU-009",
+      "title": "国内差旅费报销常见情景解读",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.4.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-009.md",
+      "input_sha256": "5217fcd5adfa7f75f368948c9ad91a281305f27b8520c11fa641651e8d6b66ec"
+    },
+    {
+      "source_id": "SYSU-010",
+      "title": "对于客观原因超标准乘坐交通工具事项，如何履行“事先报请同意”手续？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/2.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-010.md",
+      "input_sha256": "7142c02799bf2e14da40f3d5e37a35b580e8ce36978639893b9c4b14fcc88b82"
+    },
+    {
+      "source_id": "SYSU-011",
+      "title": "学生参与教学科研活动所发生的差旅费，执行什么标准？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/4.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-011.md",
+      "input_sha256": "3f3f50d21963816c5322d99e92eefbd59f0f90c00e8af2fd9bbca74cd8fd8817"
+    },
+    {
+      "source_id": "SYSU-012",
+      "title": "邀请校外专家到校开会、交流访问并需承担其差旅费用的，如何确定差旅费的级别标准？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/5.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-012.md",
+      "input_sha256": "a460da7837cdba4dbc81327146386a76ba5fbb4534c283e4a62d1245d0d781fb"
+    },
+    {
+      "source_id": "SYSU-013",
+      "title": "乘坐飞机、火车、轮船等交通工具的，交通意外保险的报销标准是多少？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/13.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-013.md",
+      "input_sha256": "a6ddf9649e40efa810621feeff788c3ae61ef49ca28ef9fef329358302b0f24c"
+    },
+    {
+      "source_id": "SYSU-014",
+      "title": "开展公务活动选择非公共交通工具，是否可以报销相关费用？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/14.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-014.md",
+      "input_sha256": "2a3109da10a8b2d71a366d434e188f7070b722046eb04520fcaa08e8de234e08"
+    },
+    {
+      "source_id": "SYSU-015",
+      "title": "出差人的伙食补助费、市内交通费按出差的自然（日历）天数计算。对自然（日历）天数应如何正确理解和执行？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/17.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-015.md",
+      "input_sha256": "44f3777389a1ac670aee7f1ebec3efd5866eca1a0d10e0c2f4f532d9f7947927"
+    },
+    {
+      "source_id": "SYSU-016",
+      "title": "住宿费注明含早（餐），是否需核减伙食补助费？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/18.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-016.md",
+      "input_sha256": "5eb951e0d69e8c7839b66ece57708129238b0908d0b2630ebdc2f0b2ae20ff61"
+    },
+    {
+      "source_id": "SYSU-017",
+      "title": "同一次出差多人同行，各人所选择的市内交通方式不同，市内交通费如何报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/19.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-017.md",
+      "input_sha256": "a12d97f30db71b92c7283a6669d962f32042ab8b38269038e3240fc83de11100"
+    },
+    {
+      "source_id": "SYSU-018",
+      "title": "出差结束后报销的时限如何？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/27.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-018.md",
+      "input_sha256": "b50164d3a24e2554d47e963c67228c107b97836118bd41d6087012a40f143732"
+    },
+    {
+      "source_id": "SYSU-019",
+      "title": "纸质版出差票据遗失，如何报销差旅费？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/28.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-019.md",
+      "input_sha256": "5e4ccf90712388b52813fc786b3402e5aabc4252ac50669ab3e306954ca69598"
+    },
+    {
+      "source_id": "SYSU-020",
+      "title": "对于既在管理岗位又有专业技术职称的人员，出访乘坐交通工具有何要求？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/3.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-020.md",
+      "input_sha256": "1201c7161e5b5498221e8f66fc6cc316810d3392c5b82331fe0e193082bace81"
+    },
+    {
+      "source_id": "SYSU-021",
+      "title": "哪些人可不购买公务机票？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/6.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-021.md",
+      "input_sha256": "f38bb894bb9446c1053347658261cb11a6beebc6f0ad6a27ea2baa6c47295d69"
+    },
+    {
+      "source_id": "SYSU-022",
+      "title": "公务机票有何购买途径？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/7.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-022.md",
+      "input_sha256": "0b3d4ce3e4d86b19c1740ddccdab58127abc32b08eb0d685c8a84366adc57674"
+    },
+    {
+      "source_id": "SYSU-023",
+      "title": "应买而没买公务机票，报销时如何处理？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/8.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-023.md",
+      "input_sha256": "f797e7573982a4740e85bea74779cc92c8597d9aa186923efb4c59620dd94fba"
+    },
+    {
+      "source_id": "SYSU-024",
+      "title": "因客观情况没买公务机票，可以特批吗？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/9.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-024.md",
+      "input_sha256": "b351f8926e2de1d02c029601158264e2e52828535b356661ab65bb42bcabe482"
+    },
+    {
+      "source_id": "SYSU-025",
+      "title": "购买机票可报销的费用项目有哪些？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/10.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-025.md",
+      "input_sha256": "b7342a1e69efd8a71a004a3e0fdb4bcc6d2bdfc7e4c66778822320c26d00c508"
+    },
+    {
+      "source_id": "SYSU-026",
+      "title": "机票超支部分由个人自理，如何计算核减金额？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/11.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-026.md",
+      "input_sha256": "2387d30df4a44e0311752dfa5afabb3c991b10bffdae1d93a74e06637e3bade6"
+    },
+    {
+      "source_id": "SYSU-027",
+      "title": "使用里程积分兑换的奖励机票如何报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/12.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-027.md",
+      "input_sha256": "ba7aa924bf0e056ac169e031896fac18c0a2a059b6098045290cc0ff1111e814"
+    },
+    {
+      "source_id": "SYSU-028",
+      "title": "出差始发地与机场不同城市的，往返机场的交通费用如何报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/15.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-028.md",
+      "input_sha256": "4c5b11861c3bda4b401ebbd7ad7a81bfc4a507781fee475592203c2957588aa7"
+    },
+    {
+      "source_id": "SYSU-029",
+      "title": "其他单位承担城市间交通费和食宿费时，个人承担的市内交通费可否报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/20.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-029.md",
+      "input_sha256": "5afac4445b818698b51ca1ca2fcfa5b7643400f5582d2337f8ff293e9faa6a0c"
+    },
+    {
+      "source_id": "SYSU-030",
+      "title": "异地参加会议培训等任务时，如何计发伙食补助费和市内交通费？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/21.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-030.md",
+      "input_sha256": "4866c248381fcca36d1ae67323b7537d7ec349363b3a65e012450664aaecb7a4"
+    },
+    {
+      "source_id": "SYSU-031",
+      "title": "主办单位收取的其他费用是否可以报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/30.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-031.md",
+      "input_sha256": "246107ec4d771aa0869c8c910de15370b888ae4ea79f1e972c03b0f4ba21e934"
+    },
+    {
+      "source_id": "SYSU-032",
+      "title": "常驻地任务确需就近住宿时，相关费用如何报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/31.html?v=527",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "effective_date": null,
+      "input_path": "inputs/SYSU-032.md",
+      "input_sha256": "f8bf8039a91290a8bf0de2b1a58eec170cfdf6961354ef5505452517de41aaac"
+    }
+  ]
+}

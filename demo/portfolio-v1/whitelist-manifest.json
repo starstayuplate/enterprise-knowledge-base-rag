@@ -1,0 +1,210 @@
+{
+  "schema_version": "portfolio-source-whitelist-1",
+  "package_version": "portfolio-v1",
+  "mode_label": "演示模式",
+  "document_count": 32,
+  "enterprise_policy_document_count": 6,
+  "contains_real_contact_information": false,
+  "files": [
+    {
+      "path": "source-corpus/inputs/SYSU-001.md",
+      "size_bytes": 3922,
+      "sha256": "5f46f2bc1864cf6f38b62c009c0571f429d8f254b073a4cfa9aa950112c94b25"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-002.md",
+      "size_bytes": 20927,
+      "sha256": "3fd5f8832b05274337705c69e4e80c6ec12151dfc04f12ee1990ba5204ca61d9"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-003.md",
+      "size_bytes": 13429,
+      "sha256": "c5f6189121395d99a77b0d1c45ab112d10e8d4d8d2efe03a541c00e17bf191cc"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-004.md",
+      "size_bytes": 10154,
+      "sha256": "5fadda74c03ec07f230e3a3f577efab2c656bdf42be348b6496381afde49a17e"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-005.md",
+      "size_bytes": 3405,
+      "sha256": "9db58b0e7b6db8b0ff3ddb3a9a124a10547f8b412ba17b3b161ec5b2f9f2f564"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-006.md",
+      "size_bytes": 4788,
+      "sha256": "87435115528c4cf4e6f670a9cced0e03f83d60471c7417914c4869636c976ba0"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-007.md",
+      "size_bytes": 15659,
+      "sha256": "cc2dfe3749818b4471ab50e004587a8157afe7a3353744e57a0a90779b5573a9"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-008.md",
+      "size_bytes": 3460,
+      "sha256": "12d307831a07f44fe183d22784b2e347e3a1c7e0e584ed4ef173b608d0efae79"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-009.md",
+      "size_bytes": 3292,
+      "sha256": "5217fcd5adfa7f75f368948c9ad91a281305f27b8520c11fa641651e8d6b66ec"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-010.md",
+      "size_bytes": 615,
+      "sha256": "7142c02799bf2e14da40f3d5e37a35b580e8ce36978639893b9c4b14fcc88b82"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-011.md",
+      "size_bytes": 300,
+      "sha256": "3f3f50d21963816c5322d99e92eefbd59f0f90c00e8af2fd9bbca74cd8fd8817"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-012.md",
+      "size_bytes": 1324,
+      "sha256": "a460da7837cdba4dbc81327146386a76ba5fbb4534c283e4a62d1245d0d781fb"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-013.md",
+      "size_bytes": 449,
+      "sha256": "a6ddf9649e40efa810621feeff788c3ae61ef49ca28ef9fef329358302b0f24c"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-014.md",
+      "size_bytes": 871,
+      "sha256": "2a3109da10a8b2d71a366d434e188f7070b722046eb04520fcaa08e8de234e08"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-015.md",
+      "size_bytes": 630,
+      "sha256": "44f3777389a1ac670aee7f1ebec3efd5866eca1a0d10e0c2f4f532d9f7947927"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-016.md",
+      "size_bytes": 210,
+      "sha256": "5eb951e0d69e8c7839b66ece57708129238b0908d0b2630ebdc2f0b2ae20ff61"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-017.md",
+      "size_bytes": 422,
+      "sha256": "a12d97f30db71b92c7283a6669d962f32042ab8b38269038e3240fc83de11100"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-018.md",
+      "size_bytes": 348,
+      "sha256": "b50164d3a24e2554d47e963c67228c107b97836118bd41d6087012a40f143732"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-019.md",
+      "size_bytes": 1895,
+      "sha256": "5e4ccf90712388b52813fc786b3402e5aabc4252ac50669ab3e306954ca69598"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-020.md",
+      "size_bytes": 384,
+      "sha256": "1201c7161e5b5498221e8f66fc6cc316810d3392c5b82331fe0e193082bace81"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-021.md",
+      "size_bytes": 608,
+      "sha256": "f38bb894bb9446c1053347658261cb11a6beebc6f0ad6a27ea2baa6c47295d69"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-022.md",
+      "size_bytes": 248,
+      "sha256": "0b3d4ce3e4d86b19c1740ddccdab58127abc32b08eb0d685c8a84366adc57674"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-023.md",
+      "size_bytes": 869,
+      "sha256": "f797e7573982a4740e85bea74779cc92c8597d9aa186923efb4c59620dd94fba"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-024.md",
+      "size_bytes": 330,
+      "sha256": "b351f8926e2de1d02c029601158264e2e52828535b356661ab65bb42bcabe482"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-025.md",
+      "size_bytes": 756,
+      "sha256": "b7342a1e69efd8a71a004a3e0fdb4bcc6d2bdfc7e4c66778822320c26d00c508"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-026.md",
+      "size_bytes": 556,
+      "sha256": "2387d30df4a44e0311752dfa5afabb3c991b10bffdae1d93a74e06637e3bade6"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-027.md",
+      "size_bytes": 255,
+      "sha256": "ba7aa924bf0e056ac169e031896fac18c0a2a059b6098045290cc0ff1111e814"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-028.md",
+      "size_bytes": 384,
+      "sha256": "4c5b11861c3bda4b401ebbd7ad7a81bfc4a507781fee475592203c2957588aa7"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-029.md",
+      "size_bytes": 444,
+      "sha256": "5afac4445b818698b51ca1ca2fcfa5b7643400f5582d2337f8ff293e9faa6a0c"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-030.md",
+      "size_bytes": 1351,
+      "sha256": "4866c248381fcca36d1ae67323b7537d7ec349363b3a65e012450664aaecb7a4"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-031.md",
+      "size_bytes": 561,
+      "sha256": "246107ec4d771aa0869c8c910de15370b888ae4ea79f1e972c03b0f4ba21e934"
+    },
+    {
+      "path": "source-corpus/inputs/SYSU-032.md",
+      "size_bytes": 959,
+      "sha256": "f8bf8039a91290a8bf0de2b1a58eec170cfdf6961354ef5505452517de41aaac"
+    },
+    {
+      "path": "source-corpus/manifest.json",
+      "size_bytes": 15902,
+      "sha256": "f068fc9c180912eeba24f6cc03c232a9b45a4eb1ea109a5485a05d6014e3ea9d"
+    },
+    {
+      "path": "source-corpus/source-blocks.json",
+      "size_bytes": 317497,
+      "sha256": "1cccdcc50fcac9df0d43ee019155970c98170b0d5c7b8d1e0c429f346ca0d9e7"
+    },
+    {
+      "path": "enterprise-policies/DOC-002_请假管理制度.md",
+      "size_bytes": 1010,
+      "sha256": "0fd940f6b81b19fbbb93c65be682ab3a4213a49f27523e28bfd7cae0a43a79d2"
+    },
+    {
+      "path": "enterprise-policies/DOC-003_加班与调休管理制度.md",
+      "size_bytes": 938,
+      "sha256": "8ede417a112c4f25a554c7772617ad3a8cd66ad15638e155ce0bbda260f7f286"
+    },
+    {
+      "path": "enterprise-policies/DOC-004_费用报销管理制度.md",
+      "size_bytes": 919,
+      "sha256": "640479476bd289017366809e44bec58f8357dd571a8b235ffa606b1c862da306"
+    },
+    {
+      "path": "enterprise-policies/DOC-006_岗位薪酬等级制度.md",
+      "size_bytes": 838,
+      "sha256": "5490114a6ffc578420d278edd22ff6c257b314c587bdc8a8ab137310498e6c7a"
+    },
+    {
+      "path": "enterprise-policies/DOC-011_加班餐费补贴规定.md",
+      "size_bytes": 685,
+      "sha256": "72a6e70c110c0f23427d7f52894a4d6a22ffa790b4064eb53d3fbec8ab3710fe"
+    },
+    {
+      "path": "enterprise-policies/DOC-012_费用报销补充规定.md",
+      "size_bytes": 667,
+      "sha256": "18394b07305a4944f4e4cc8150701d1fdb8fa46d7c196470bd20f11cec032f22"
+    }
+  ]
+}

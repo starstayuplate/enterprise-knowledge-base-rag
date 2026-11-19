@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Conversation history storage</title>
+  </head>
+  <body>
+    <script>
+      (() => {
+        let lastSavedRevision = null;
+
+        const post = (type, payload = {}) => {
+          window.parent.postMessage(
+            { isStreamlitMessage: true, type, ...payload },
+            "*",
+          );
+        };
+
+        const setHeight = () => {
+          post("streamlit:setFrameHeight", { height: 0 });
+        };
+
+        window.addEventListener("message", (event) => {
+          const message = event.data;
+          if (!message || message.type !== "streamlit:render") return;
+
+          const args = message.args || {};
+          const storageKey = args.storage_key;
+          if (!storageKey) return;
+
+          if (args.action === "load") {
+            let payload = null;
+            try {
+              const stored = window.localStorage.getItem(storageKey);
+              payload = stored ? JSON.parse(stored) : null;
+            } catch (_) {
+              payload = null;
+            }
+            post("streamlit:setComponentValue", {
+              value: { status: "loaded", payload },
+            });
+          } else if (
+            args.action === "save"
+            && args.revision
+            && args.revision !== lastSavedRevision
+          ) {
+            try {
+              window.localStorage.setItem(
+                storageKey,
+                JSON.stringify(args.payload),
+              );
+              lastSavedRevision = args.revision;
+            } catch (_) {
+              // Keep the app usable if browser storage is unavailable.
+            }
+          }
+
+          setHeight();
+        });
+
+        post("streamlit:componentReady", { apiVersion: 1 });
+        setHeight();
+      })();
+    </script>
+  </body>
+</html>
